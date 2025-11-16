@@ -1,0 +1,155 @@
+/* ================================
+   COMPLETE DOCUMENT STYLING
+================================ */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f5d1;  /* yellowish white */
+    color: #0b3d0b;             /* dark green */
+}
+
+/* Center all section headings */
+h2 {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 2.2rem;
+    color: #0b3d0b;
+}
+
+/* ================================
+   PARALLAX EFFECT
+================================ */
+.parallax {
+    background-image: url('images/nature-bg.jpg');
+    height: 55vh;
+    background-attachment: fixed;     /* Parallax */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-text {
+    color: white;
+    font-size: 3rem;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 15px 30px;
+    border-radius: 10px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Simple fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ================================
+   ABOUT SECTION + GRID
+================================ */
+.about-section {
+    padding: 40px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.box {
+    background-color: #dce7d1;
+    padding: 25px;
+    border-radius: 12px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+/* Hover transform + color change */
+.box:hover {
+    transform: scale(1.05);
+    background-color: #bdd7b0;
+}
+
+/* ================================
+   RESPONSIVE VIDEO
+================================ */
+.video-wrapper {
+    max-width: 800px;
+    margin: auto;
+    margin-top: 30px;
+}
+
+video {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* ================================
+   CSS SMILEY FACE + ANIMATION
+================================ */
+.smiley-section {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.smiley {
+    width: 150px;
+    height: 150px;
+    background-color: #f7f4b2;
+    border-radius: 50%;
+    margin: auto;
+    position: relative;
+    border: 4px solid #0b3d0b;
+    transition: transform 0.4s ease;
+}
+
+/* Hover animation: smiley jumps */
+.smiley:hover {
+    transform: translateY(-10px) rotate(5deg);
+}
+
+/* Eyes */
+.eye {
+    width: 20px;
+    height: 20px;
+    background-color: #0b3d0b;
+    border-radius: 50%;
+    position: absolute;
+    top: 45px;
+}
+
+.eye.left {
+    left: 40px;
+}
+
+.eye.right {
+    right: 40px;
+}
+
+/* Mouth */
+.mouth {
+    width: 60px;
+    height: 30px;
+    border: 4px solid #0b3d0b;
+    border-top: none;
+    border-radius: 0 0 40px 40px;
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ================================
+   FOOTER
+================================ */
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #0b3d0b;
+    color: #f8f5d1;
+    text-align: center;
+}
